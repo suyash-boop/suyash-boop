@@ -1,67 +1,103 @@
-# 👋 Hello World
+<img src="assets/banner.svg" width="100%" alt="Suyash Padole. Building things in Nagpur, the Orange City.">
 
-I'm a second-year **Computer Engineering** student at the Ramdeobaba University, Nagpur, passionate about SWE, AI + robotics, and cognitive science, experienced in backend, ML / DL research, LLM (fine-tuning, agents, LLMOps, SLM/VLM), cloud IaaS / cloud native, iOS development, terminal UI.
+I'm a student and DevOps engineer. I build web apps, AI agents and the occasional desktop app, then set up the AWS side that runs them. Here are the five projects I'd show you first.
 
-Outside of tech I enjoy classical literature, history, and philosophy, exploring their connections to the human condition in our modern technological era.
+<a href="https://crustify.tech"><img src="assets/crustify.svg" width="100%" alt="Crustify: drag a file, tap Shift, drop it on a format."></a>
 
-<!-- ![Jet's GitHub stats](https://githubcard.com/supreme-gg-gg.svg?d=n0TWszJZ) -->
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=suyash-boop&show_icons=true&theme=radical)
+**[Crustify](https://crustify.tech)** is an offline file converter for Windows. It handles images, video, audio, PDFs and documents, and has built-in tools like compress, crop and redact.
 
+<p>
+<img src="assets/tech/csharp.svg" height="28" alt="C#">
+<img src="assets/tech/dotnet.svg" height="28" alt=".NET 8">
+<img src="assets/tech/wpf.svg" height="28" alt="WPF">
+<img src="assets/tech/imagemagick.svg" height="28" alt="ImageMagick">
+<img src="assets/tech/nextjs.svg" height="28" alt="Next.js">
+<img src="assets/tech/cloudflare.svg" height="28" alt="Cloudflare">
+</p>
 
-## Skills
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/carebeat.svg" width="100%" alt="CareBeat: a heart with a steady heartbeat line at night.">
+<p><b>CareBeat</b><br>A Hindi and English companion for people recovering at home after a heart attack, with a voice assistant, overnight heart reports and a doctor's review loop. <b>Our team won 1st place out of 117.</b></p>
+<p>
+<img src="assets/tech/typescript.svg" height="28" alt="TypeScript">
+<img src="assets/tech/react-native.svg" height="28" alt="React Native">
+<img src="assets/tech/expo.svg" height="28" alt="Expo">
+<img src="assets/tech/express.svg" height="28" alt="Express">
+<img src="assets/tech/postgresql.svg" height="28" alt="PostgreSQL">
+<img src="assets/tech/prisma.svg" height="28" alt="Prisma">
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/suyash-boop/AWS-Sage"><img src="assets/awsage.svg" width="100%" alt="AWSage: asking a cloud account why S3 cost more this month."></a>
+<p><b><a href="https://github.com/suyash-boop/AWS-Sage">AWSage</a></b><br>Ask questions about your AWS account in plain English. It's read-only by design, so it can inspect resources and costs but never change them.</p>
+<p>
+<img src="assets/tech/typescript.svg" height="28" alt="TypeScript">
+<img src="assets/tech/langgraph.svg" height="28" alt="LangGraph">
+<img src="assets/tech/aws-sdk.svg" height="28" alt="AWS SDK">
+<img src="assets/tech/postgresql.svg" height="28" alt="PostgreSQL">
+<img src="assets/tech/prisma.svg" height="28" alt="Prisma">
+<img src="assets/tech/terraform.svg" height="28" alt="Terraform">
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/suyash-boop/build.to"><img src="assets/buildto.svg" width="100%" alt="build.to: moving a card across a project board."></a>
+<p><b><a href="https://github.com/suyash-boop/build.to">build.to</a></b><br>A developer community where people publish articles and keep a profile, plus a workspace with task boards, milestones and releases for building projects together.</p>
+<p>
+<img src="assets/tech/typescript.svg" height="28" alt="TypeScript">
+<img src="assets/tech/nextjs.svg" height="28" alt="Next.js">
+<img src="assets/tech/fastify.svg" height="28" alt="Fastify">
+<img src="assets/tech/postgresql.svg" height="28" alt="PostgreSQL">
+<img src="assets/tech/prisma.svg" height="28" alt="Prisma">
+<img src="assets/tech/redis.svg" height="28" alt="Redis">
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/suyash-boop/glass-agency"><img src="assets/glass-agency.svg" width="100%" alt="Glass Agency: four AI agents at work behind a window."></a>
+<p><b><a href="https://github.com/suyash-boop/glass-agency">Glass Agency</a></b><br>A web studio run by AI agents inside Discord, where the client can watch the work happen and a human approves every price. <a href="https://youtu.be/iT23r25aiKE">Watch the demo</a>.</p>
+<p>
+<img src="assets/tech/python.svg" height="28" alt="Python">
+<img src="assets/tech/discord.svg" height="28" alt="Discord"><br>
+<img src="assets/tech/claude-code.svg" height="28" alt="Claude Code">
+<img src="assets/tech/github-pages.svg" height="28" alt="GitHub Pages">
+</p>
+</td>
+</tr>
+</table>
 
-### Languages
+### DevOps and AWS
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+I look after the servers too: Docker, CI, infrastructure as code and keeping access tight. This is how I'd design a production app on AWS:
 
-### AI/ML & Data Science
+<img src="assets/devops.svg" width="100%" alt="A production app on AWS. Users go through Cloudflare to a load balancer, the only public part. App tasks run on ECS in two private zones, and use the primary RDS database and Redis; a standby database and Redis replica in the second zone are ready to take over. S3, Secrets Manager, IAM and CloudWatch support it. GitHub Actions tests and builds each push, stores the image in ECR and rolls it out.">
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD54F?style=for-the-badge&logo=huggingface&logoColor=black)
-![Sk-learn](https://img.shields.io/badge/Sk--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LangGraph](https://img.shields.io/badge/langgraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+<p>
+<img src="assets/tech/ec2.svg" height="28" alt="AWS EC2">
+<img src="assets/tech/iam.svg" height="28" alt="AWS IAM">
+<img src="assets/tech/docker.svg" height="28" alt="Docker">
+<img src="assets/tech/terraform.svg" height="28" alt="Terraform">
+<img src="assets/tech/github-actions.svg" height="28" alt="GitHub Actions"><br>
+<img src="assets/tech/caddy.svg" height="28" alt="Caddy">
+<img src="assets/tech/nginx.svg" height="28" alt="Nginx">
+<img src="assets/tech/pm2.svg" height="28" alt="PM2">
+<img src="assets/tech/cloudflare.svg" height="28" alt="Cloudflare">
+<img src="assets/tech/linux.svg" height="28" alt="Linux">
+</p>
 
-### Backend
+### What I work with
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+<p align="center">
+<img src="assets/crates/web.svg" width="380" alt="Web apps: Next.js, React, TypeScript, Tailwind CSS, Motion, Vite, React Query, shadcn/ui, Zustand.">
+<img src="assets/crates/backend.svg" width="380" alt="Backend: Node.js, Express, Fastify, FastAPI, Socket.IO, Celery, BullMQ, Zod, Discord bots.">
+<img src="assets/crates/ai.svg" width="380" alt="AI and machine learning: Python, LangGraph, Claude, OpenAI, Groq, AI SDK, PyTorch, Transformers, scikit-learn.">
+<img src="assets/crates/data.svg" width="380" alt="Data: PostgreSQL, Prisma, Redis, Supabase, Drizzle, pgvector, Firebase, SQLAlchemy, Neon.">
+<img src="assets/crates/apps.svg" width="380" alt="Mobile, desktop and devices: React Native, Expo, C#, .NET, WPF, Swift, Rust, Arduino.">
+<img src="assets/crates/cloud.svg" width="380" alt="Cloud and shipping: Docker, Cloudflare, Terraform, AWS, GitHub Actions, Caddy, Sentry, PostHog, Vitest.">
+</p>
 
-### Frontend
+### Say hello
 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-### Cloud
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### Others
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Actions](https://img.shields.io/badge/github%2Factions-004088?style=for-the-badge&logo=githubactions&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/suyash-padole/), [X](https://x.com/Atlantisxd) or [dev.to](https://dev.to/suyashatlantis)
