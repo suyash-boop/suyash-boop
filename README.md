@@ -90,9 +90,9 @@ I look after the servers too: Docker, CI, infrastructure as code and keeping acc
 ### What I work with
 
 <p align="center">
-<img src="assets/crates/web.svg" width="380" alt="Web apps: Next.js, React, TypeScript, Tailwind CSS, Motion, Vite, React Query, shadcn/ui, Zustand.">
+<img src="assets/crates/web.svg" width="380" alt="Web apps: Next.js, React, shadcn/ui, TypeScript, Tailwind CSS, Vite, React Query, Motion, Zustand.">
 <img src="assets/crates/backend.svg" width="380" alt="Backend: Node.js, Express, Fastify, FastAPI, Socket.IO, Celery, BullMQ, Zod, Discord bots.">
-<img src="assets/crates/ai.svg" width="380" alt="AI and machine learning: Python, LangGraph, Claude, OpenAI, Groq, AI SDK, PyTorch, Transformers, scikit-learn.">
+<img src="assets/crates/ai.svg" width="380" alt="AI and machine learning: Python, LangGraph, Groq, Claude, Transformers, AI SDK, OpenAI, PyTorch, scikit-learn.">
 <img src="assets/crates/data.svg" width="380" alt="Data: PostgreSQL, Prisma, Redis, Supabase, Drizzle, pgvector, Firebase, SQLAlchemy, Neon.">
 <img src="assets/crates/apps.svg" width="380" alt="Mobile, desktop and devices: React Native, Expo, C#, .NET, WPF, Swift, Rust, Arduino.">
 <img src="assets/crates/cloud.svg" width="380" alt="Cloud and shipping: Docker, Cloudflare, Terraform, AWS, GitHub Actions, Caddy, Sentry, PostHog, Vitest.">
